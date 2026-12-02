@@ -2,7 +2,7 @@
 name = "autocommit"
 version = "0.2.2"
 description = ""
-authors = ["pavan kumar kandapagari <785pavan@gmail.com>"]
+authors = ["pavan kumar kandapagari <kandapagari.pavan@gmail.com>"]
 readme = "README.md"
 license = "MIT"
 packages = [{ include = "src", from = "." }]
